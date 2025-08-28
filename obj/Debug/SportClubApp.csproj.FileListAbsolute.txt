@@ -1,0 +1,18 @@
+C:\Users\alyona\source\repos\SportClubApp\SportClubApp\bin\Debug\SportClubApp.exe.config
+C:\Users\alyona\source\repos\SportClubApp\SportClubApp\bin\Debug\SportClubApp.exe
+C:\Users\alyona\source\repos\SportClubApp\SportClubApp\bin\Debug\SportClubApp.pdb
+C:\Users\alyona\source\repos\SportClubApp\SportClubApp\obj\Debug\SportClubApp.csproj.AssemblyReference.cache
+C:\Users\alyona\source\repos\SportClubApp\SportClubApp\obj\Debug\SportClubApp.Properties.Resources.resources
+C:\Users\alyona\source\repos\SportClubApp\SportClubApp\obj\Debug\SportClubApp.csproj.GenerateResource.cache
+C:\Users\alyona\source\repos\SportClubApp\SportClubApp\obj\Debug\SportClubApp.csproj.CoreCompileInputs.cache
+C:\Users\alyona\source\repos\SportClubApp\SportClubApp\obj\Debug\SportClubApp.exe
+C:\Users\alyona\source\repos\SportClubApp\SportClubApp\obj\Debug\SportClubApp.pdb
+C:\Users\alyona\Downloads\Telegram Desktop\SportClubApp\SportClubApp\SportClubApp\bin\Debug\SportClubApp.exe.config
+C:\Users\alyona\Downloads\Telegram Desktop\SportClubApp\SportClubApp\SportClubApp\bin\Debug\SportClubApp.exe
+C:\Users\alyona\Downloads\Telegram Desktop\SportClubApp\SportClubApp\SportClubApp\bin\Debug\SportClubApp.pdb
+C:\Users\alyona\Downloads\Telegram Desktop\SportClubApp\SportClubApp\SportClubApp\obj\Debug\SportClubApp.csproj.AssemblyReference.cache
+C:\Users\alyona\Downloads\Telegram Desktop\SportClubApp\SportClubApp\SportClubApp\obj\Debug\SportClubApp.Properties.Resources.resources
+C:\Users\alyona\Downloads\Telegram Desktop\SportClubApp\SportClubApp\SportClubApp\obj\Debug\SportClubApp.csproj.GenerateResource.cache
+C:\Users\alyona\Downloads\Telegram Desktop\SportClubApp\SportClubApp\SportClubApp\obj\Debug\SportClubApp.csproj.CoreCompileInputs.cache
+C:\Users\alyona\Downloads\Telegram Desktop\SportClubApp\SportClubApp\SportClubApp\obj\Debug\SportClubApp.exe
+C:\Users\alyona\Downloads\Telegram Desktop\SportClubApp\SportClubApp\SportClubApp\obj\Debug\SportClubApp.pdb
